@@ -29,7 +29,6 @@ Built using **LangGraph** for workflow orchestration and **LangChain** for LLM +
 
 ## 🏗️ Architecture
 
-\`\`\`
 User Query
     ↓
 Supervisor Agent
@@ -44,7 +43,6 @@ Generator Agent
 Reviewer Agent
     ↓
 Final Response
-\`\`\`
 
 ---
 
@@ -67,7 +65,6 @@ Final Response
 
 ## 📁 Project Structure
 
-\`\`\`
 agentflow-ai/
 │
 ├── app/
@@ -83,7 +80,6 @@ agentflow-ai/
 │
 ├── requirements.txt
 └── README.md
-\`\`\`
 
 ---
 
